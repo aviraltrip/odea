@@ -13,7 +13,7 @@ export const TEXTS = {
     'machines.depot_to_approve': 'à approuver',
     'machines.depot_unapproved_tip': 'Pas encore approuvé : au premier lancement depuis Odea, on te demandera de lui faire confiance ; un agent qui veut y lancer est refusé. Approuver un dossier couvre aussi ses sous-dossiers (pas les dépôts git qu\'il contient, qui s\'approuvent à part).',
     'machines.depot_no_longer': 'plus déclaré',
-    'machines.depot_no_longer_more': ' Le poste ne le déclare plus (déplacé ou supprimé ?) : sa case reste, on peut la décocher.',
+    'machines.depot_no_longer_more': ' La machine ne le déclare plus (déplacé ou supprimé ?) : sa case reste, on peut la décocher.',
     'machines.note_approve': 'Projet pas encore approuvé : on te le demandera au lancement.',
     'machines.model_agora_default': '{nom} · défaut Odea',
     'machines.model_default': '{nom} · défaut',

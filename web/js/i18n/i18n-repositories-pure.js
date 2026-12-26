@@ -180,7 +180,7 @@ export const TEXTS = {
     'repos.pf_msg_forge_host': 'nomme l’hôte de forge `{matched}`',
     'repos.pf_sug_forge_host': 'Écris « la forge » ou « la forge locale » au lieu de nommer l’hôte.',
     'repos.pf_msg_machine_name': 'nomme la machine `{matched}`',
-    'repos.pf_sug_machine_name': 'Écris « le serveur » ou « le poste » au lieu de nommer une machine.',
+    'repos.pf_sug_machine_name': 'Écris « le serveur » ou « la machine » au lieu de nommer une machine.',
     'repos.pf_msg_ip_address': 'contient l’adresse IP `{matched}`',
     'repos.pf_sug_ip_address': 'Retire les adresses IP de la partie montrable ; les détails d’hôte vont dans les présences.',
     'repos.pf_msg_localhost': 'contient `{matched}`',

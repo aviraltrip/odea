@@ -89,7 +89,7 @@ export const TEXTS = {
     'net.kv_address': 'adresse',
     'net.kv_state': 'état',
     'net.kv_delivery': 'livraison',
-    'net.kv_host': 'poste',
+    'net.kv_host': 'machine',
     'net.kv_liaison': 'liaison',
     'net.kv_model': 'modèle',
     'net.unknown': 'inconnu',

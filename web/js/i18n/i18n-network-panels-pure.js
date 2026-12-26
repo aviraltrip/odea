@@ -23,7 +23,7 @@ export const TEXTS = {
     'ss.session_n': 'session n° {id}',
     'ss.filter_ended': 'terminées',
     'ss.end_odea_only': 'terminer = fermer dans Odea seulement',
-    'ss.no_host': 'sans poste',
+    'ss.no_host': 'sans machine',
     'ss.ctx_fail': 'échec',
     'ss.ctx_unmeasurable': 'non mesurable',
     'ss.ctx_unknown_reason': 'raison inconnue',

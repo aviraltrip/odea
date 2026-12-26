@@ -29,9 +29,9 @@ cas('groups: the key is stable and prefixed, distinct from the title', () => {
   assert.equal(r[0].cle, 'poste:demo');
 });
 
-cas('groups: a session without machine goes into "sans poste", last', () => {
+cas('groups: a session without machine goes into "sans machine", last', () => {
   const r = P.groupByMachine([s(1, null), s(2, 'zeta'), s(3, '')]);
-  assert.deepEqual(r.map((g) => g.titre), ['zeta', 'sans poste']);
+  assert.deepEqual(r.map((g) => g.titre), ['zeta', 'sans machine']);
   assert.deepEqual(ids(r[1].lignes), [1, 3]);
 });
 
